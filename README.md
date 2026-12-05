@@ -131,7 +131,7 @@ Python · scikit-learn · pandas · joblib · matplotlib · Streamlit
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE(1)) file for details.
 
 ## Author
 
