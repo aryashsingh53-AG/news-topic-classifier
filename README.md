@@ -3,6 +3,13 @@
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://news-topic-classifier-5rvi5to5poav4f5rnruh9r.streamlit.app/)
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![pandas](https://img.shields.io/badge/pandas-Data-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![NLP](https://img.shields.io/badge/NLP-TF--IDF-6C63FF)](https://scikit-learn.org/stable/modules/feature_extraction.html#tfidf-term-weighting)
+[![License: MIT](https://img.shields.io/github/license/aryashsingh53-AG/news-topic-classifier?color=green)](LICENSE)
+[![Last Commit](https://img.shields.io/github/last-commit/aryashsingh53-AG/news-topic-classifier)](https://github.com/aryashsingh53-AG/news-topic-classifier/commits/main)
+[![GitHub Stars](https://img.shields.io/github/stars/aryashsingh53-AG/news-topic-classifier?style=social)](https://github.com/aryashsingh53-AG/news-topic-classifier/stargazers)
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://news-topic-classifier-5rvi5to5poav4f5rnruh9r.streamlit.app/)
 
 An end-to-end NLP project that classifies news/article text into one of 6 topics. It trains and compares three classical ML models, saves the best one, and serves it through an interactive Streamlit web app.
 
